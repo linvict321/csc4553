@@ -1,10 +1,18 @@
+#include "tinyFS.h"
+#include <stdio.h>
+
 /* Makes a blank TinyFS file system of size nBytes on the unix file
 specified by ‘filename’. This function should use the emulated disk library
 to open the specified unix file, and upon success, format the file to be a
 mountable disk. This includes initializing all data to 0x00, setting magic
 numbers, initializing and writing the superblock and free blocks. Must
 return a specified success/error code. */
-int tfs_mkfs(char *filename, int nBytes);
+int tfs_mkfs(char *filename, int nBytes){
+
+    
+
+    return 0;
+}
 /* tfs_mount(char *diskname) “mounts” a TinyFS file system located within
 ‘diskname’. tfs_unmount(void) “unmounts” the currently mounted file system.
 PA5.md 2026-11-24
@@ -39,14 +47,14 @@ int tfs_readByte(fileDescriptor FD, char *buffer);
 success/error codes.*/
 int tfs_seek(fileDescriptor FD, int offset);
 
-tfs_displayFragments() /* this function allows the user to see a map of all
+void tfs_displayFragments(){} /* this function allows the user to see a map of all
 blocks with the non-free blocks clearly designated. You can return this as
 a linked list or a bit map which you can use to display the map with */
-tfs_defrag() /* moves blocks such that all free blocks are contiguous at
+void tfs_defrag(){} /* moves blocks such that all free blocks are contiguous at
 the end of the disk. This should be verifiable with the
 tfs_displayFraments() function */
-tfs_rename(fileDescriptor FD, char* newName) /* Renames a file. New name
+void tfs_rename(fileDescriptor FD, char* newName) {}/* Renames a file. New name
 should be passed in. File has to be open. */
-tfs_readdir() /* lists all the files and directories on the disk, print the
+void tfs_readdir(){} /* lists all the files and directories on the disk, print the
 list to stdout -- Note: if you don’t have hierarchical directories, this
 just reads the root directory aka “all files” */
