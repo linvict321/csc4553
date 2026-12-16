@@ -1,7 +1,10 @@
 #ifndef TINYFSERROR_H
 #define TINYFSERROR_H
 
-#define 
-
-
+#define NBYTES_TOO_SMALL_FAIL -1
+#define ERROR_FILEOPEN -2
+#define ERROR_RW -3
+#define ERROR_TOOMANYDISKS -4
+#define ERROR_NODISK -5;
+#define ERROR_MISMATCHBLOCK -6;
 #endif
