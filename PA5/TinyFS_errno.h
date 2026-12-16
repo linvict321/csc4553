@@ -6,5 +6,8 @@
 #define ERROR_RW -3
 #define ERROR_TOOMANYDISKS -4
 #define ERROR_NODISK -5;
-#define ERROR_MISMATCHBLOCK -6;
+#define ERROR_MISMATCHBLOCK -6
+#define ERROR_PREMOUNTED -7
+#define ERROR_BADFS -8
+#define ERROR_NOUNMOUNT -9;
 #endif
